@@ -1,0 +1,5 @@
+aws-session-manager-plugin
+git-remote-codecommit
+python312
+wslu
+yay

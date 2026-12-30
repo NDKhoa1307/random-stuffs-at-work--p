@@ -5,17 +5,10 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
-# Aliases
-alias ls='ls --color=auto'
-alias grep='grep --color=auto'
-alias vi='nvim'
-alias lg='lazygit'
-alias kiro='kiro-cli'
-
 PS1='[\u@\h \W]\$ '
 
 # Export path for packages
-export PATH="/home/khoand1307/.local/bin:$PATH" # .local/bin
+export PATH="$HOME/.local/bin:$PATH" # .local/bin
 export PATH="$PATH:/opt/nvim-linux-x86_64/bin"  # Nvim
 
 # DHA VizERP setups
@@ -50,3 +43,11 @@ export N_PREFIX="$HOME/n"; [[ :$PATH: == *":$N_PREFIX/bin:"* ]] || PATH+=":$N_PR
 
 # Enable checkwinsize
 shopt -s checkwinsize
+
+# Open Browser automatically
+export BROWSER=wslview
+
+source ~/bash_scripts/aliases.sh
+
+# Machine-local secrets and work-only settings (untracked)
+[[ -f ~/.bashrc.local ]] && source ~/.bashrc.local
